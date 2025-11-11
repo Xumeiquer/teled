@@ -1,0 +1,12 @@
+{
+  "api_id": 0,
+  "api_hash": "",
+  "database_dir": ".tdlib/database",
+  "files_dir": ".tdlib/files",
+  "download_dir": "downloads",
+  "api_port": 8080,
+  "use_test_dc": false,
+  "bot_token": "",
+  "log_level": 1
+}
+
